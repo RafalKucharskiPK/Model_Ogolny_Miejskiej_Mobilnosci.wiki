@@ -1,0 +1,1 @@
+Model Ogólny Miejskiej Mobilności (c) Rafał Kucharski, Politechnika Krakowska, 2018.
