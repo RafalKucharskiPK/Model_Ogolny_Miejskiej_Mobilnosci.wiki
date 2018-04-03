@@ -12,6 +12,22 @@
 
 * Wykonaj ćwiczenie pierwsze z http://www.zsk.pk.edu.pl/system/physicals/224/original/NiB_2018.pdf
 
+# Zakres projektu
+
+## Modyfikacja istniejącego modelu
+
+`do uzupełnienia`
+
+## Budowa własnego modelu
+
+1. Statyczne tło: https://www.youtube.com/watch?v=4KFUHnpLAwc
+2. Mapa i węzły: https://www.youtube.com/watch?v=gIF1vGXIJOA
+3. Odcinki: https://www.youtube.com/watch?v=47VBFejHEkg
+4. Zamykanie relacji skrętnych: https://www.youtube.com/watch?v=NnhgSYLQVxE
+5. Rejony komunikacyjne: https://www.youtube.com/watch?v=byujp2ufNE0
+6. Rozkład ruchu: http://youtu.be/hVQWL0CVxq0
+7. Odczytanie pracy przewozowej: http://youtu.be/mkcK3Y4Hhbg
+
 # Pomoce dydaktyczne
 
 * Visum Quickstart `\Users\Public\Documents\PTV Vision\PTV Visum 17\Tutorial_Quickstart\Visum_Quickstart_POL.pdf`
